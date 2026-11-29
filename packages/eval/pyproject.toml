@@ -5,7 +5,7 @@ description = "Gold sets, metrics and per-stage gates for the Recall Radar AI wo
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "pydantic==2.14.3",
-    "pyyaml==6.0.3",
+    "pyyaml==6.0.4",
 ]
 
 [build-system]
