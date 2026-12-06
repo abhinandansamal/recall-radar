@@ -5,7 +5,7 @@ description = "Downloads public source data (Safety Gate, ABO, GPSR) into the la
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "defusedxml==0.7.1",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "pillow==13.0.0",
     "rr-core",
 ]
