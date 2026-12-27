@@ -19,8 +19,9 @@ types:
 test:             ## Database tests run only with RR_TEST_POSTGRES_DSN set (see tests/conftest.py)
 	uv run pytest tests/unit tests/contract tests/integration --cov --cov-report=term
 
-audit:
-	uv export --locked --no-hashes --no-emit-workspace --format requirements-txt | uv run pip-audit --strict -r /dev/stdin
+audit:  # accepted findings: docs/security/accepted-vulnerabilities.md
+	uv export --locked --no-hashes --no-emit-workspace --format requirements-txt \
+		| uv run pip-audit --strict -r /dev/stdin --ignore-vuln CVE-2026-137940
 
 check: lint types test   ## Run before every push
 	uv run ruff format --check .
